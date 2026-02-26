@@ -1,0 +1,27 @@
+Analyzing project...                                            
+
+   info - Don't invoke 'print' in production code - lib\data\repositories\todo_repository_impl.dart:131:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:152:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:153:32 - deprecated_member_use
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:8:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:17:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:28:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:31:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:35:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:39:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:42:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:45:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:47:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:51:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:57:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:60:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:65:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:67:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:71:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:90:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:93:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:96:3 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:98:5 - avoid_print
+   info - Don't invoke 'print' in production code - test\verify_sync.dart:101:3 - avoid_print
+
+23 issues found. (ran in 4.9s)
